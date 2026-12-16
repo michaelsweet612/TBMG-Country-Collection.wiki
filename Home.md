@@ -8,6 +8,7 @@ It is one addon. You don't need any of the parts separately.
 
 | Page | What's on it |
 |---|---|
+| [FAQ](FAQ) | Questions and answers, and why things are the way they are |
 | [Installation](Installation) | How to download and update it |
 | [MCPD](MCPD) | Wanted stars, arrests, prison, traffic stops, going on duty |
 | [Weapons](Weapons) | Every weapon and what each button does |

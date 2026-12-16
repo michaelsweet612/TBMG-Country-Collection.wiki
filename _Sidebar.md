@@ -1,6 +1,7 @@
 **TbMg's Country Collection**
 
 - [Home](Home)
+- [FAQ](FAQ)
 - [Installation](Installation)
 - [MCPD](MCPD)
 - [Weapons](Weapons)
